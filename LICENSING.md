@@ -36,5 +36,5 @@ Contribution rules are documented in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Contact (commercial)
 
-- **Discord (intake):** https://hybrowse.gg/discord
+- To request a quote, contact the maintainers through [GitHub Discussions](https://github.com/Hybrowse/hytale-session-token-broker/discussions). Keep commercial details private.
 - For contracting/invoicing, you will be asked to provide a contact email and continue via email.
